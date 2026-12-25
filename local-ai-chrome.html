@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ローカルAI | ara nova</title>
+  <meta name="description" content="Chromeに内蔵されたAI（Gemini Nano）を使い、文書の検索・質問・要約・翻訳などをパソコンの中だけで行う、データを社外に出さないAI活用の技術検証。">
+  <link rel="stylesheet" href="style.css">
+  <script src="works.js" defer></script>
+  <script src="tech.js" defer></script>
+  <script src="nav.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="ara nova">ara <span style="color:#0066cc;">nova</span></a>
+    <nav class="nav" id="nav"></nav>
+    <button id="menuBtn" class="menu-btn" aria-label="メニュー"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner container">
+      <div class="hero-text">
+        <span class="tag">技術検証</span>
+        <h1>ローカルAI</h1>
+        <p>Local AI Workspaceは、Chromeに内蔵されたAI（Gemini Nano）を使って、文書の検索・質問・要約・翻訳などをパソコンの中だけで行う仕組みです。顧客情報や契約書など、社外に出せないデータを扱う業務を想定しています。</p>
+        <p class="case-hero-note">技術：Chrome Built-in AI（Gemini Nano）　｜　種別：<a href="index.html#projects">技術検証</a>（検証中）</p>
+        <a class="btn" href="#video">デモ動画を見る</a>
+      </div>
+      <div class="hero-image" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>現場の課題</h2>
+      <p>情報漏えいへの懸念が高まる中、データを社外に出さずにAIを活用したいという要望があります。</p>
+      <div class="case-grid">
+        <article class="case-card">
+          <h3>社外に出せないデータ</h3>
+          <p>顧客情報、取引契約書、社内規程など、外部のAIサービスに送れない情報があります。</p>
+        </article>
+        <article class="case-card">
+          <h3>費用と環境の負担</h3>
+          <p>クラウドのAIは利用料や専用の環境が必要で、高性能なPCを用意しにくい中小企業には負担になります。</p>
+        </article>
+        <article class="case-card">
+          <h3>ネットワークへの依存</h3>
+          <p>ネットワークに接続できない環境や、外部との通信を制限している環境では、クラウドのAIを使えません。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>解決アプローチ</h2>
+      <p>Chromeに内蔵されたAI（Gemini Nano）をそのまま利用します。AIはパソコン内で動作し、文書の内容を外部のサーバーに送らずに処理します。</p>
+      <div class="case-grid four">
+        <article class="case-card">
+          <h3>データを外に出さない</h3>
+          <p>文書の検索も、AIによる要約や質問への回答も、すべて端末の中で処理します。</p>
+        </article>
+        <article class="case-card">
+          <h3>追加費用・サーバー不要</h3>
+          <p>Chromeがあれば利用でき、AIの利用料や専用サーバーは必要ありません。</p>
+        </article>
+        <article class="case-card">
+          <h3>オフラインで動作</h3>
+          <p>AIモデルもUSBメモリに同梱しているため、ネットワークからのダウンロードは不要です。ネットワークのない環境でも基本的な機能を使えます。</p>
+        </article>
+        <article class="case-card">
+          <h3>出典付きの回答</h3>
+          <p>社内文書への質問には、回答と一緒に根拠となるファイルとページを表示します。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="container">
+      <h2>機能紹介：文書検索（社内文書RAG）</h2>
+      <p>フォルダを選ぶだけで文書を検索でき、質問すると社内文書をもとにAIが回答します。</p>
+      <div class="case-grid">
+        <article class="case-card">
+          <h3>フォルダをスキャン</h3>
+          <p>選んだフォルダ内の文書を読み込みます。更新時は、変更されたファイルだけを処理します。</p>
+        </article>
+        <article class="case-card">
+          <h3>キーワード検索</h3>
+          <p>スペース区切りでAND検索ができ、関連度順などで並べ替えられます。</p>
+        </article>
+        <article class="case-card">
+          <h3>AIに質問</h3>
+          <p>質問すると、社内文書を探して回答します。回答には出典（ファイル名・ページ）が付き、そのまま開けます。</p>
+        </article>
+        <article class="case-card">
+          <h3>追加の質問</h3>
+          <p>回答に続けて追問できます。会話履歴の消去や、新しい会話の開始もできます。</p>
+        </article>
+        <article class="case-card">
+          <h3>OCR</h3>
+          <p>スキャンPDFや画像の文字も認識して、検索の対象にします。認識結果には「OCR」と表示されます。</p>
+        </article>
+        <article class="case-card">
+          <h3>索引の管理</h3>
+          <p>索引の消去、エクスポート、インポートができます。</p>
+        </article>
+      </div>
+      <div class="diagram">
+        <img src="images/local-ai-search.webp" width="992" height="650" loading="lazy" style="min-width:900px;" alt="社内文書への質問に、出典付きで回答する画面">
+      </div>
+      <span class="diagram-hint">← 横にスクロールできます →</span>
+      <p class="case-caption">社内文書への質問と、出典付きの回答（テスト用の文書で動作確認）</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>機能紹介：AIツール</h2>
+      <p>Local AI Toolboxとして、用途別のAI機能をまとめて使えます。</p>
+      <div class="case-grid">
+        <article class="case-card">
+          <h3>文章を作る・整える</h3>
+          <ul class="info-list">
+            <li>要約：長い文章を短くまとめます</li>
+            <li>翻訳：文章を別の言語に訳します</li>
+            <li>書き換え：言い回しや文体を変えます</li>
+            <li>文章作成：指示をもとに文章を作ります</li>
+            <li>校正：誤字・脱字や表現を確認します</li>
+          </ul>
+        </article>
+        <article class="case-card">
+          <h3>業務データを扱う</h3>
+          <ul class="info-list">
+            <li>分類：内容に応じて振り分けます</li>
+            <li>情報抽出：文章から必要な項目を取り出します</li>
+            <li>一括処理：複数のデータをまとめて処理します</li>
+          </ul>
+        </article>
+        <article class="case-card">
+          <h3>対話・画像・判定</h3>
+          <ul class="info-list">
+            <li>チャット：AIと対話します</li>
+            <li>画像：画像を使ってAIに質問します</li>
+            <li>言語検出：文章の言語を判定します</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" class="section">
+    <div class="container">
+      <h2>デモ動画</h2>
+      <p>Local AI Workspaceの操作の様子を動画で紹介しています。</p>
+      <iframe class="case-video" src="https://www.youtube.com/embed/ewOsYzpC_2Q" title="ローカルAI デモ動画" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>動作環境・留意点</h2>
+      <dl class="stack-list">
+        <div><dt>ブラウザ</dt><dd>Google Chrome（デスクトップ版）</dd></div>
+        <div><dt>AI</dt><dd>Gemini Nano（Chrome内蔵・端末内で動作）</dd></div>
+        <div><dt>検証PC</dt><dd>メモリ8GBのPCで動作を確認</dd></div>
+        <div><dt>提供形態</dt><dd>USBメモリ（アプリとAIモデルを同梱）。PCにコピーするだけで使用可能</dd></div>
+        <div><dt>ネットワーク</dt><dd>不要。オフラインで動作します</dd></div>
+        <div><dt>利用できる機能</dt><dd>Chromeのバージョンや環境により異なります</dd></div>
+      </dl>
+      <div class="evidence">
+        <strong>留意点</strong>
+        <ul class="info-list">
+          <li>AIの回答は誤りを含むことがあります。必ず出典で確認してください。</li>
+          <li>端末内で動く小型のAIのため、クラウドの大規模なAIに比べると、長い文書や複雑な判断は不得意です。</li>
+          <li>OCRの認識結果には、誤字が含まれることがあります。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>使用技術</h2>
+      <dl class="stack-list">
+        <div><dt>AI</dt><dd>Chrome Built-in AI（Gemini Nano）</dd></div>
+        <div><dt>内蔵AI API</dt><dd>LanguageModel / Summarizer / Translator / LanguageDetector ほか</dd></div>
+        <div><dt>文書検索</dt><dd>キーワード検索 ＋ 出典付きAI回答（RAG）</dd></div>
+        <div><dt>OCR</dt><dd>ブラウザ内で動作するOCR（日本語＋英語）</dd></div>
+        <div><dt>実行形態</dt><dd>ブラウザで動作するWebアプリ（HTML / JavaScript）</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section tech">
+    <div class="container">
+      <h2>他の技術検証</h2>
+      <div class="services-grid" id="otherTech"></div>
+      <p style="margin-top:22px;"><a class="btn" href="index.html#projects">技術検証一覧へ戻る</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> ara nova</div>
+    <nav class="footer-nav"><a href="privacy.html">プライバシーポリシー</a></nav>
+  </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
