@@ -11,7 +11,7 @@ window.ARANOVA_ICONS = Object.assign(window.ARANOVA_ICONS || {}, {
 
 window.ARANOVA_TECH_GROUPS = {
   cold: { title: '冷蔵・冷凍設備の温度管理' },
-  ai:   { title: 'AI・画像解析' }
+  ai:   { title: 'AI・画像解' }
 };
 
 window.ARANOVA_TECH = [
